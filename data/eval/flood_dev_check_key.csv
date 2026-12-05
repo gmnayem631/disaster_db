@@ -1,0 +1,121 @@
+row,article,start,text,label,models
+1,dev-01,791,"Rafiqul Islam of the Porakandulia area of Dhobaura said, ""There is an extreme shortage of dry food and clean water among",AFFECTED_PEOPLE,qwen
+2,dev-02,139,"approximately 12,000",DISPLACED,qwen
+3,dev-02,235,"As a result, the plight of the flood-affected people has intensified, with the families in the Char areas suffering the ",AFFECTED_PEOPLE,qwen
+4,dev-02,497,Many have been forced to abandon their houses and seek refuge on boats and elevated surfaces and face a scarcity of dry ,DISPLACED,qwen
+5,dev-02,639,More than two hundred,DISPLACED,qwen
+6,dev-02,2589,"I have been severely affected by this flood.""",AFFECTED_PEOPLE,qwen
+7,dev-02,3027,"We have sufficient cash and dry food stockpiled, and the UNO and UP chairmen have been instructed to take immediate acti",RELIEF_INFO,qwen
+8,dev-02,3165,"Relief distribution has already commenced,"" he said.",RELIEF_INFO,qwen
+9,dev-04,4006,"Jurain, Shyampur, and Rayerbagh are affected by the encroached Kadamtali and Manda canals.",AFFECTED_PEOPLE,qwen
+10,dev-04,4910,"Mirpur is affected by the clogged Paris Khal, which the city is currently cleaning, Azaz said.",AFFECTED_PEOPLE,qwen
+11,dev-07,190,"The disaster management and relief ministry came up with this information on Saturday, adding that they have already sen",RELIEF_INFO,qwen
+12,dev-07,403,Directives have been given to turn local government and private buildings into shelter centres for the flood-affected pe,RELIEF_INFO,qwen
+13,dev-08,1062,"3,834",RELIEF_INFO,qwen
+14,dev-09,3391,"around 20,000",DISPLACED,qwen
+15,dev-09,3417,"5,000",DISPLACED,qwen
+16,dev-10,2306,"Thousands of people have been affected in the districts, as rising water levels of the major rivers left people stranded",AFFECTED_PEOPLE,qwen
+17,dev-10,3605,"Despite the improvement, a huge number of people continue to remain marooned, and cultivable lands, and roads are still ",DISPLACED,qwen
+18,dev-10,4347,"Faridpur Deputy Commissioner Atul Sarkar said:  The flood affected families are being closely monitored, and are being p",RELIEF_INFO,qwen
+19,dev-10,5182,"80,000",DISPLACED,qwen
+20,dev-13,2431,over 100,DISPLACED,qwen
+21,dev-13,2436,100 people had taken shelter,DISPLACED,xlmr
+22,dev-13,2687,131,DISPLACED,qwen
+23,dev-13,2736,150,DISPLACED,qwen
+24,dev-13,2833,A control room has been opened,RELIEF_INFO,xlmr
+25,dev-14,1331,"8,966 people from 2,625 families were still awaiting the",DISPLACED,xlmr
+26,dev-14,1331,"8,966",DISPLACED,qwen
+27,dev-14,1349,"2,625",DISPLACED,qwen
+28,dev-15,870,11,DISPLACED,qwen
+29,dev-15,1639,"Apart from Fatikchhari, many people in Raozan, Lohagara, Satkania, Chandanaish, Mirsarai and Sitakunda remain stranded a",DISPLACED,qwen
+30,dev-17,1220,65,DISPLACED,qwen
+31,dev-17,2397,"However, they are also facing an acute food crisis, the affected dwellers said.",AFFECTED_PEOPLE,qwen
+32,dev-18,1355,eight,DISPLACED,qwen
+33,dev-18,1429,15,DISPLACED,qwen
+34,dev-18,1453,Seven,DISPLACED,qwen
+35,dev-18,2624,547,RELIEF_INFO,qwen
+36,dev-18,2950,We have allocated sufficient relief goods for the affected people.,RELIEF_INFO,qwen
+37,dev-18,2958,allocated sufficient relief goods,RELIEF_INFO,xlmr
+38,dev-20,2923,Medical treatment and essential medicines will be provided to affected communities to prevent disease outbreaks.,RELIEF_INFO,qwen
+39,dev-20,5029,"2,85,996 people and 31,203 livestock remain in 3,612 shelters",DISPLACED,xlmr
+40,dev-20,5029,"2,85,996",DISPLACED,qwen
+41,dev-23,741,The two missing are from Moulvibazar,FATALITIES,xlmr
+42,dev-23,745,two,MISSING,qwen
+43,dev-23,875,over 0.415 million,DISPLACED,qwen
+44,dev-23,902,"Along with rescue operations, governmental and non-governmental organisations are distributing relief supplies.",RELIEF_INFO,qwen
+45,dev-23,1234,Field hospital has also been set up in Feni.,RELIEF_INFO,xlmr
+46,dev-24,179,no new deaths,FATALITIES,xlmr
+47,dev-24,829,"3,654",RELIEF_INFO,qwen
+48,dev-26,0,Hundreds of thousands of people have been displaced,DISPLACED,xlmr
+49,dev-26,0,"Hundreds of thousands of people have been displaced across Bangladesh, particularly in the northern, northeastern, and c",DISPLACED,qwen
+50,dev-26,1429,Also Read- Chittagong hit hard by flood Thousands of people have been affected in the districts while rising water level,AFFECTED_PEOPLE,qwen
+51,dev-26,3399,200,DISPLACED,qwen
+52,dev-26,4891,three,RELIEF_INFO,qwen
+53,dev-26,5455,nearly one lakh,DISPLACED,qwen
+54,dev-26,5524,People have taken shelter on flood control embankments,DISPLACED,xlmr
+55,dev-26,6812,3.5 lakh,AFFECTED_PEOPLE,qwen
+56,dev-26,7231,51,DISPLACED,qwen
+57,dev-27,157,"Around 100,000",DISPLACED,qwen
+58,dev-27,394,They are in need of immediate rehabilitation and relief as well.,RELIEF_INFO,qwen
+59,dev-27,1045,The district administration distributed dry foods and clean drinking water to the affected areas.,RELIEF_INFO,qwen
+60,dev-27,1181,24,RELIEF_INFO,qwen
+61,dev-27,1199,250 families have already been shifted,DISPLACED,xlmr
+62,dev-27,1199,250,DISPLACED,qwen
+63,dev-27,1565,The disaster has severely affected the Sunamganj district in Sylhet.,AFFECTED_PEOPLE,qwen
+64,dev-27,2255,"1,200 homes flooded",DISPLACED,xlmr
+65,dev-27,3446,"300 metric tons of rice and 1,265 packets of dry food have been supplied",RELIEF_INFO,xlmr
+66,dev-27,3446,300,RELIEF_INFO,qwen
+67,dev-27,3474,"1,265",RELIEF_INFO,qwen
+68,dev-27,3619,200 tons of rice and Tk3 lakh have been kept in stock,RELIEF_INFO,xlmr
+69,dev-27,3619,200,RELIEF_INFO,qwen
+70,dev-27,3642,3 lakh,RELIEF_INFO,qwen
+71,dev-28,1991,"These August floods spelled doom for Abdur Rashed, a fish farmer from Lebubunia village in Gabura union of Satkhira. """,AFFECTED_PEOPLE,qwen
+72,dev-28,4523,rising death tolls dominated the headlines,FATALITIES,xlmr
+73,dev-28,7120,000 crore,RELIEF_INFO,qwen
+74,dev-29,971,131,RELIEF_INFO,qwen
+75,dev-29,1260,"3,000",RELIEF_INFO,qwen
+76,dev-31,1336,50 people have been trapped,DISPLACED,xlmr
+77,dev-31,1404,Around 40,DISPLACED,qwen
+78,dev-32,966,"Tahmilur Rahman, upazila nirbahi officer of Gowainghat, said: ""Many people have become marooned due to the second phase ",DISPLACED,qwen
+79,dev-32,1314,Hundreds of people of Zakiganj,AFFECTED_PEOPLE,xlmr
+80,dev-32,1314,Hundreds of people of Zakiganj upazila were affected.,AFFECTED_PEOPLE,qwen
+81,dev-33,279,Tk12.67 crore has been returned to the national coffer,RELIEF_INFO,xlmr
+82,dev-33,2819,"received Tk3,51,66,987 for repairs",RELIEF_INFO,xlmr
+83,dev-34,1430,up to 21,DISPLACED,qwen
+84,dev-35,418,152,AFFECTED_PEOPLE,qwen
+85,dev-35,970,over one lakh,DISPLACED,qwen
+86,dev-35,1786,"several hundred flood-hit people, whose homes already were inundated by the",DISPLACED,xlmr
+87,dev-35,2980,28,AFFECTED_PEOPLE,qwen
+88,dev-35,3537,"6,75,937 people of 21 wards in the city and 1323 villages at 116 unions under 13 upazilas in the district were affected",AFFECTED_PEOPLE,xlmr
+89,dev-35,3537,"6,75,937",AFFECTED_PEOPLE,qwen
+90,dev-35,3556,21,AFFECTED_PEOPLE,qwen
+91,dev-35,3735,627,RELIEF_INFO,qwen
+92,dev-35,5733,55,FATALITIES,qwen
+93,dev-36,304,"20,728",AFFECTED_PEOPLE,qwen
+94,dev-36,630,"2,309 have been suffering from respiratory tract infections",FATALITIES,xlmr
+95,dev-36,630,"2,309",AFFECTED_PEOPLE,qwen
+96,dev-36,1278,10,FATALITIES,qwen
+97,dev-37,221,"The flooding has claimed the life of a young man in Fulgazi upazila, who was swept away by the strong currents, while an",FATALITIES,qwen
+98,dev-37,339,another person remains missing,MISSING,xlmr
+99,dev-37,371,Over 400,RELIEF_INFO,qwen
+100,dev-37,1092,"Although locals managed to rescue him, he was declared dead upon arrival at Fulgazi Upazila Health Complex.",FATALITIES,qwen
+101,dev-37,1548,Displaced residents are now seeking shelter as local authorities and volunteer organizations distribute relief supplies.,DISPLACED,qwen
+102,dev-37,2539,two,RELIEF_INFO,qwen
+103,dev-37,2576,around 100,DISPLACED,qwen
+104,dev-37,2872,two,RELIEF_INFO,qwen
+105,dev-37,2902,evacuating around 300 people,DISPLACED,xlmr
+106,dev-37,2913,around 300,DISPLACED,qwen
+107,dev-40,531,Flood-affected people stranded in remote localities desperately wait for relief amid a situation of complete breakdown o,DISPLACED,qwen
+108,dev-40,1153,over 3.93 lakh,DISPLACED,qwen
+109,dev-40,1663,"among the dead people 41 were men, 12 were children and six were women",FATALITIES,xlmr
+110,dev-40,1685,41,FATALITIES,qwen
+111,dev-40,1698,12,FATALITIES,qwen
+112,dev-40,1719,six,FATALITIES,qwen
+113,dev-40,1761,23,FATALITIES,qwen
+114,dev-40,1800,Noakhali nine deaths,FATALITIES,xlmr
+115,dev-40,1809,nine,FATALITIES,qwen
+116,dev-40,1833,six,FATALITIES,qwen
+117,dev-40,2741,14,FATALITIES,qwen
+118,dev-40,4340,468,AFFECTED_PEOPLE,qwen
+119,dev-40,4368,90,AFFECTED_PEOPLE,qwen
+120,dev-41,554,Some flood affected people started to go back to the flood shelter centres due to the rising of the Dharla river water t,DISPLACED,qwen
