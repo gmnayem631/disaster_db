@@ -268,6 +268,34 @@ def run_xlmr(articles, name):
     return cache
 
 
+def extra_gold(answers, key):
+    """The author's check of unannotated predictions (build_check_sheet.py).
+    answers: {row: "yes"/"no"/"unsure"}; key: rows of <name>_check_key.csv.
+    Every "yes" becomes an extra annotation: {article: [span, ...]}."""
+    extra = {}
+    for k in key:
+        if str(answers.get(int(k["row"]), "")).strip().lower() != "yes":
+            continue
+        start = int(k["start"])
+        extra.setdefault(k["article"], []).append(
+            {"start": start, "end": start + len(k["text"]), "label": k["label"], "text": k["text"]})
+    return extra
+
+
+def read_check(name):
+    """Answers from data/eval/<name>_check.xlsx and the key file. Returns (extra_gold, counts)."""
+    from openpyxl import load_workbook
+    ws = load_workbook(os.path.join(EVAL_DIR, f"{name}_check.xlsx"), read_only=True).active
+    answers = {int(r[0]): (r[5] or "") for r in ws.iter_rows(min_row=2, values_only=True) if r[0]}
+    with open(os.path.join(EVAL_DIR, f"{name}_check_key.csv"), encoding="utf-8") as f:
+        key = list(csv.DictReader(f))
+    counts = {}
+    for v in answers.values():
+        v = str(v).strip().lower() or "blank"
+        counts[v] = counts.get(v, 0) + 1
+    return extra_gold(answers, key), counts
+
+
 def hybrid_spans(xlmr_pred, qwen_pred):
     """The fallback design: XLM-R decides the class of every number it marks;
     Qwen adds only numbers XLM-R did not mark at all. (In the real system
@@ -281,8 +309,10 @@ def fmt(x):
     return "  n/a" if x is None else f"{x:5.1f}"
 
 
-def report(gold_path, name):
+def report(gold_path, name, checked=False):
     articles = load_gold(gold_path)
+    extra, check_counts = read_check(name) if checked else ({}, None)
+    out_name = f"{name}_corrected" if checked else name
     qwen = read_json(cache_path(name, "qwen"), {"articles": {}})
     done = [a for a in articles
             if qwen["articles"].get(a["id"], {}).get("sha") == a["sha"]]
@@ -293,13 +323,16 @@ def report(gold_path, name):
               f"Both models are scored on those {len(done)} only.")
     xlmr = run_xlmr(done, name)
 
+    def gold_of(a):
+        return gold_spans(a["doc"]) + extra.get(a["id"], [])
+
     sets = {}
     for key, statuses in (("qwen", MAIN_STATUSES), ("qwen_with_review", WITH_REVIEW)):
-        sets[key] = [{"id": a["id"], "gold": gold_spans(a["doc"]),
+        sets[key] = [{"id": a["id"], "gold": gold_of(a),
                       "pred": qwen_spans(qwen["articles"][a["id"]]["claims"], statuses),
                       "other": every_answer(qwen["articles"][a["id"]]["claims"])}
                      for a in done]
-    sets["xlmr"] = [{"id": a["id"], "gold": gold_spans(a["doc"]),
+    sets["xlmr"] = [{"id": a["id"], "gold": gold_of(a),
                      "pred": [s for s in xlmr[a["id"]]["ents"] if s["label"] in SCORED_CLASSES]}
                     for a in done]
 
@@ -323,6 +356,9 @@ def report(gold_path, name):
     line = "-" * 86
     print(f"\nACCURACY OF IMPACT NUMBERS  ({len(done)} test articles, {gold_path})")
     print("Rule: same class + overlapping characters. P = precision, R = recall, F1 in %.")
+    if checked:
+        print(f"CORRECTED reference: the author's check {check_counts}; "
+              f"{sum(len(v) for v in extra.values())} 'yes' rows added as annotations.")
     print(line)
     print(f"{'Class':<17}{'Count':>6} | {'XLM-R  P     R    F1':>22} | "
           f"{'XLM-R + Qwen  P     R    F1':>29}")
@@ -360,10 +396,11 @@ def report(gold_path, name):
            "qwen_version": qwen.get("version"), "llm": qwen.get("llm"),
            "qwen_article_status": statuses, "rule": "same class + character overlap, one-to-one",
            "classes": SCORED_CLASSES,
+           "corrected_by_author_check": check_counts,
            "results": {k: {kk: vv for kk, vv in v.items() if kk != "errors"}
                        for k, v in results.items()}}
-    write_json(cache_path(name, "report"), out)
-    errors_path = os.path.join(EVAL_DIR, f"{name}_errors.csv")
+    write_json(cache_path(out_name, "report"), out)
+    errors_path = os.path.join(EVAL_DIR, f"{out_name}_errors.csv")
     with open(errors_path, "w", encoding="utf-8", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["model", "article", "error", "annotated", "predicted", "text", "start"])
@@ -371,7 +408,7 @@ def report(gold_path, name):
             for err in results[model]["errors"]:
                 writer.writerow([model, err["article"], err["error"], err["annotated"],
                                  err["predicted"], err["text"], err["start"]])
-    print(f"\nSaved: {cache_path(name, 'report')}\n       {errors_path}  (every mistake, both models)")
+    print(f"\nSaved: {cache_path(out_name, 'report')}\n       {errors_path}  (every mistake, both models)")
 
 
 def main(argv=None):
@@ -381,11 +418,14 @@ def main(argv=None):
     parser.add_argument("--name", default="flood_test", help="name used for the files in data/eval/")
     parser.add_argument("--limit", type=int, help="run: only this many articles now")
     parser.add_argument("--model", default="qwen3:8b")
+    parser.add_argument("--checked", action="store_true",
+                        help="score: add the author's 'yes' rows from <name>_check.xlsx "
+                             "(build_check_sheet.py) to the annotations; writes <name>_corrected_*")
     args = parser.parse_args(argv)
     if args.step == "run":
         run_qwen(args.gold, args.name, args.limit, args.model)
     else:
-        report(args.gold, args.name)
+        report(args.gold, args.name, args.checked)
 
 
 if __name__ == "__main__":

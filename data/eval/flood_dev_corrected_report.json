@@ -1,0 +1,368 @@
+{
+ "created": "2026-12-06 09:35",
+ "gold": "data\\annotations\\dev.spacy",
+ "articles_scored": 41,
+ "articles_total": 41,
+ "qwen_version": {
+  "extraction": "b5",
+  "prompt": "p5",
+  "model": "qwen3:8b"
+ },
+ "llm": {
+  "backend": "ollama",
+  "model": "qwen3:8b",
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "host": "http://127.0.0.1:11434",
+  "think": false,
+  "options": {
+   "temperature": 0,
+   "num_gpu": 0,
+   "num_ctx": 8192,
+   "num_predict": 4096
+  }
+ },
+ "qwen_article_status": {
+  "complete": 38,
+  "partial": 3
+ },
+ "rule": "same class + character overlap, one-to-one",
+ "classes": [
+  "FATALITIES",
+  "DISPLACED",
+  "AFFECTED_PEOPLE",
+  "MISSING",
+  "RELIEF_INFO"
+ ],
+ "corrected_by_author_check": {
+  "yes": 87,
+  "no": 28,
+  "unsure": 5
+ },
+ "results": {
+  "xlmr": {
+   "per_class": {
+    "FATALITIES": {
+     "tp": 59,
+     "fp": 3,
+     "fn": 14,
+     "inside": 1,
+     "support": 73,
+     "precision": 95.16129032258065,
+     "recall": 80.82191780821918,
+     "f1": 87.40740740740742
+    },
+    "DISPLACED": {
+     "tp": 52,
+     "fp": 7,
+     "fn": 30,
+     "inside": 0,
+     "support": 82,
+     "precision": 88.13559322033898,
+     "recall": 63.41463414634146,
+     "f1": 73.75886524822694
+    },
+    "AFFECTED_PEOPLE": {
+     "tp": 28,
+     "fp": 0,
+     "fn": 23,
+     "inside": 0,
+     "support": 51,
+     "precision": 100.0,
+     "recall": 54.90196078431373,
+     "f1": 70.8860759493671
+    },
+    "MISSING": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "inside": 0,
+     "support": 10,
+     "precision": 100.0,
+     "recall": 90.0,
+     "f1": 94.73684210526316
+    },
+    "RELIEF_INFO": {
+     "tp": 39,
+     "fp": 2,
+     "fn": 32,
+     "inside": 0,
+     "support": 71,
+     "precision": 95.1219512195122,
+     "recall": 54.929577464788736,
+     "f1": 69.64285714285714
+    }
+   },
+   "micro": {
+    "tp": 187,
+    "fp": 12,
+    "fn": 100,
+    "inside": 1,
+    "support": 287,
+    "precision": 93.96984924623115,
+    "recall": 65.1567944250871,
+    "f1": 76.95473251028805
+   },
+   "macro_f1": 79.28640957062434
+  },
+  "qwen": {
+   "per_class": {
+    "FATALITIES": {
+     "tp": 61,
+     "fp": 4,
+     "fn": 12,
+     "inside": 1,
+     "support": 73,
+     "precision": 93.84615384615384,
+     "recall": 83.56164383561644,
+     "f1": 88.40579710144928
+    },
+    "DISPLACED": {
+     "tp": 62,
+     "fp": 12,
+     "fn": 20,
+     "inside": 1,
+     "support": 82,
+     "precision": 83.78378378378379,
+     "recall": 75.60975609756098,
+     "f1": 79.48717948717949
+    },
+    "AFFECTED_PEOPLE": {
+     "tp": 40,
+     "fp": 7,
+     "fn": 11,
+     "inside": 2,
+     "support": 51,
+     "precision": 85.1063829787234,
+     "recall": 78.43137254901961,
+     "f1": 81.6326530612245
+    },
+    "MISSING": {
+     "tp": 7,
+     "fp": 0,
+     "fn": 3,
+     "inside": 0,
+     "support": 10,
+     "precision": 100.0,
+     "recall": 70.0,
+     "f1": 82.3529411764706
+    },
+    "RELIEF_INFO": {
+     "tp": 51,
+     "fp": 5,
+     "fn": 20,
+     "inside": 20,
+     "support": 71,
+     "precision": 91.07142857142857,
+     "recall": 71.83098591549296,
+     "f1": 80.31496062992125
+    }
+   },
+   "micro": {
+    "tp": 221,
+    "fp": 28,
+    "fn": 66,
+    "inside": 24,
+    "support": 287,
+    "precision": 88.75502008032129,
+    "recall": 77.00348432055749,
+    "f1": 82.46268656716417
+   },
+   "macro_f1": 82.43870629124902
+  },
+  "hybrid": {
+   "per_class": {
+    "FATALITIES": {
+     "tp": 67,
+     "fp": 6,
+     "fn": 6,
+     "inside": 1,
+     "support": 73,
+     "precision": 91.78082191780823,
+     "recall": 91.78082191780823,
+     "f1": 91.78082191780823
+    },
+    "DISPLACED": {
+     "tp": 70,
+     "fp": 18,
+     "fn": 12,
+     "inside": 0,
+     "support": 82,
+     "precision": 79.54545454545455,
+     "recall": 85.36585365853658,
+     "f1": 82.35294117647058
+    },
+    "AFFECTED_PEOPLE": {
+     "tp": 41,
+     "fp": 6,
+     "fn": 10,
+     "inside": 0,
+     "support": 51,
+     "precision": 87.2340425531915,
+     "recall": 80.3921568627451,
+     "f1": 83.67346938775512
+    },
+    "MISSING": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "inside": 0,
+     "support": 10,
+     "precision": 100.0,
+     "recall": 90.0,
+     "f1": 94.73684210526316
+    },
+    "RELIEF_INFO": {
+     "tp": 61,
+     "fp": 7,
+     "fn": 10,
+     "inside": 2,
+     "support": 71,
+     "precision": 89.70588235294117,
+     "recall": 85.91549295774648,
+     "f1": 87.76978417266187
+    }
+   },
+   "micro": {
+    "tp": 248,
+    "fp": 37,
+    "fn": 39,
+    "inside": 3,
+    "support": 287,
+    "precision": 87.01754385964912,
+    "recall": 86.41114982578398,
+    "f1": 86.71328671328672
+   },
+   "macro_f1": 88.06277175199179
+  },
+  "qwen_with_review": {
+   "per_class": {
+    "FATALITIES": {
+     "tp": 66,
+     "fp": 8,
+     "fn": 7,
+     "inside": 1,
+     "support": 73,
+     "precision": 89.1891891891892,
+     "recall": 90.41095890410958,
+     "f1": 89.79591836734693
+    },
+    "DISPLACED": {
+     "tp": 64,
+     "fp": 13,
+     "fn": 18,
+     "inside": 1,
+     "support": 82,
+     "precision": 83.11688311688312,
+     "recall": 78.04878048780488,
+     "f1": 80.50314465408803
+    },
+    "AFFECTED_PEOPLE": {
+     "tp": 41,
+     "fp": 14,
+     "fn": 10,
+     "inside": 2,
+     "support": 51,
+     "precision": 74.54545454545455,
+     "recall": 80.3921568627451,
+     "f1": 77.35849056603774
+    },
+    "MISSING": {
+     "tp": 7,
+     "fp": 0,
+     "fn": 3,
+     "inside": 0,
+     "support": 10,
+     "precision": 100.0,
+     "recall": 70.0,
+     "f1": 82.3529411764706
+    },
+    "RELIEF_INFO": {
+     "tp": 55,
+     "fp": 10,
+     "fn": 16,
+     "inside": 25,
+     "support": 71,
+     "precision": 84.61538461538461,
+     "recall": 77.46478873239437,
+     "f1": 80.88235294117646
+    }
+   },
+   "micro": {
+    "tp": 233,
+    "fp": 45,
+    "fn": 54,
+    "inside": 29,
+    "support": 287,
+    "precision": 83.81294964028777,
+    "recall": 81.18466898954703,
+    "f1": 82.4778761061947
+   },
+   "macro_f1": 82.17856954102396
+  },
+  "xlmr_exact": {
+   "per_class": {
+    "FATALITIES": {
+     "tp": 43,
+     "fp": 20,
+     "fn": 30,
+     "inside": 0,
+     "support": 73,
+     "precision": 68.25396825396825,
+     "recall": 58.9041095890411,
+     "f1": 63.23529411764706
+    },
+    "DISPLACED": {
+     "tp": 44,
+     "fp": 15,
+     "fn": 38,
+     "inside": 0,
+     "support": 82,
+     "precision": 74.57627118644068,
+     "recall": 53.65853658536586,
+     "f1": 62.4113475177305
+    },
+    "AFFECTED_PEOPLE": {
+     "tp": 24,
+     "fp": 4,
+     "fn": 27,
+     "inside": 0,
+     "support": 51,
+     "precision": 85.71428571428571,
+     "recall": 47.05882352941176,
+     "f1": 60.75949367088607
+    },
+    "MISSING": {
+     "tp": 8,
+     "fp": 1,
+     "fn": 2,
+     "inside": 0,
+     "support": 10,
+     "precision": 88.88888888888889,
+     "recall": 80.0,
+     "f1": 84.21052631578948
+    },
+    "RELIEF_INFO": {
+     "tp": 26,
+     "fp": 15,
+     "fn": 45,
+     "inside": 0,
+     "support": 71,
+     "precision": 63.41463414634146,
+     "recall": 36.61971830985916,
+     "f1": 46.42857142857143
+    }
+   },
+   "micro": {
+    "tp": 145,
+    "fp": 55,
+    "fn": 142,
+    "inside": 0,
+    "support": 287,
+    "precision": 72.5,
+    "recall": 50.522648083623686,
+    "f1": 59.54825462012319
+   },
+   "macro_f1": 63.4090466101249
+  }
+ }
+}

@@ -133,6 +133,16 @@ python score_extraction.py run              # the rest (~2-3 h); resumable, alre
 python score_extraction.py score            # table in seconds; plain XLM-R is run and cached the first time
 ```
 
+Correcting gaps in the annotations (pooled check, both models, blind):
+
+```
+python build_check_sheet.py --gold data/annotations/dev.spacy --name flood_dev   # -> data/eval/flood_dev_check.xlsx
+#   the author answers yes / no / unsure per row (column F); do not open flood_dev_check_key.csv first
+python score_extraction.py score --gold data/annotations/dev.spacy --name flood_dev --checked
+#   "yes" rows become annotations -> flood_dev_corrected_report.json / _errors.csv (original files untouched)
+```
+Report both the original and the corrected score. The check only covers numbers some model found.
+
 - Rule: a prediction is correct when the class matches the annotation and the characters overlap
   (one prediction per annotation; numbers are matched before whole cue sentences). The original
   exact-span rule of `evaluator.py` is printed for XLM-R as a reference.

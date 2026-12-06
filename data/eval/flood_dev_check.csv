@@ -1,121 +1,121 @@
-row	article	found_text	label_given	sentence	answer	note
-1	dev-01	(whole sentence)	AFFECTED_PEOPLE	"Rafiqul Islam of the Porakandulia area of Dhobaura said, ""There is an extreme shortage of dry food and clean water among the Dhobaura flood victims."		
-2	dev-02	"approximately 12,000"	DISPLACED	"The Brahmaputra, Dharla, Teesta, and Dudhkumar rivers in Kurigram are witnessing a steady rise in water levels, leading to the trapping of approximately 12,000 families residing in low-lying areas across nine upazilas of the district."		
-3	dev-02	(whole sentence)	AFFECTED_PEOPLE	"As a result, the plight of the flood-affected people has intensified, with the families in the Char areas suffering the most."		
-4	dev-02	(whole sentence)	DISPLACED	Many have been forced to abandon their houses and seek refuge on boats and elevated surfaces and face a scarcity of dry food and clean water.		
-5	dev-02	More than two hundred	DISPLACED	"More than two hundred families, residing in ten chars including Purba Baladoba, Kalir Alga, Musarchar, and Sadar Char in the Brahmaputra river basin of Ulipur Upazila, have evacuated their homes and are currently living in inhospitable conditions aboard boats and elevated areas."		
-6	dev-02	(whole sentence)	AFFECTED_PEOPLE	"I have been severely affected by this flood."""		
-7	dev-02	(whole sentence)	RELIEF_INFO	"We have sufficient cash and dry food stockpiled, and the UNO and UP chairmen have been instructed to take immediate action when required."		
-8	dev-02	(whole sentence)	RELIEF_INFO	"Relief distribution has already commenced,"" he said."		
-9	dev-04	(whole sentence)	AFFECTED_PEOPLE	"Jurain, Shyampur, and Rayerbagh are affected by the encroached Kadamtali and Manda canals."		
-10	dev-04	(whole sentence)	AFFECTED_PEOPLE	"Mirpur is affected by the clogged Paris Khal, which the city is currently cleaning, Azaz said."		
-11	dev-07	(whole sentence)	RELIEF_INFO	"The disaster management and relief ministry came up with this information on Saturday, adding that they have already sent the necessary amount of reliefs and cash assistance to the people of flood-affected areas."		
-12	dev-07	(whole sentence)	RELIEF_INFO	Directives have been given to turn local government and private buildings into shelter centres for the flood-affected people.		
-13	dev-08	"3,834"	RELIEF_INFO	"A total of 12,38,048 families have been stranded in the flood while 4,69,523 people took refuge at 3,834 shelter centers."		
-14	dev-09	"around 20,000"	DISPLACED	"Rangamati district authorities said around 20,000 people from 5,000 families are currently living in landslide-prone areas, with 31 spots marked as high-risk zones in the district town."		
-15	dev-09	"5,000"	DISPLACED	"Rangamati district authorities said around 20,000 people from 5,000 families are currently living in landslide-prone areas, with 31 spots marked as high-risk zones in the district town."		
-16	dev-10	(whole sentence)	AFFECTED_PEOPLE	"Thousands of people have been affected in the districts, as rising water levels of the major rivers left people stranded in waterlogged areas, putting them at risk of contracting water-borne diseases."		
-17	dev-10	(whole sentence)	DISPLACED	"Despite the improvement, a huge number of people continue to remain marooned, and cultivable lands, and roads are still flooded."		
-18	dev-10	(whole sentence)	RELIEF_INFO	" Faridpur Deputy Commissioner Atul Sarkar said:  The flood affected families are being closely monitored, and are being provided with the necessary relief items."		
-19	dev-10	"80,000"	DISPLACED	"The 200kg cow is worth Tk1 lakh, but the highest offer I got was Tk 80,000  According to the district Department Of Livestock Services, there are over 400,000 cows, close to 300,000 goats and sheep in the district."		
-20	dev-13	over 100	DISPLACED	"Fulgazi UNO Fahria Islam informed that collapses occurred at four spots and over 100 people had taken shelter, with food support provided."		
-21	dev-13	100 people had taken shelter	DISPLACED	"Fulgazi UNO Fahria Islam informed that collapses occurred at four spots and over 100 people had taken shelter, with food support provided."		
-22	dev-13	131	DISPLACED	"District commissioner Saiful Islam said 131 schools have been prepared as shelters, with 150 people already relocated."		
-23	dev-13	150	DISPLACED	"District commissioner Saiful Islam said 131 schools have been prepared as shelters, with 150 people already relocated."		
-24	dev-13	A control room has been opened	RELIEF_INFO	A control room has been opened and all public and private institutions have been instructed to safeguard vital documents and equipment.		
-25	dev-14	(whole sentence)	DISPLACED	"The office of the deputy commissioners of Feni informed on Friday that 8,966 people from 2,625 families were still awaiting the flash flood to return home from flood shelters, reported New Age correspondent in Feni."		
-26	dev-14	"8,966"	DISPLACED	"The office of the deputy commissioners of Feni informed on Friday that 8,966 people from 2,625 families were still awaiting the flash flood to return home from flood shelters, reported New Age correspondent in Feni."		
-27	dev-14	"2,625"	DISPLACED	"The office of the deputy commissioners of Feni informed on Friday that 8,966 people from 2,625 families were still awaiting the flash flood to return home from flood shelters, reported New Age correspondent in Feni."		
-28	dev-15	11	DISPLACED	"As Halda was flowing 68 cm above its danger level at Narayanhat point as of 11:00am today, most of the low-lying areas of Fatikchhari, including Narayanhat, Bhujpur, Paindong, Lelang, Samitirhat, Harualchari, Suabil were submerged by floodwater. """		
-29	dev-15	(whole sentence)	DISPLACED	"Apart from Fatikchhari, many people in Raozan, Lohagara, Satkania, Chandanaish, Mirsarai and Sitakunda remain stranded at home due to the flash floods."		
-30	dev-17	65	DISPLACED	"Flood victim Ahela Bewa, 65, of Heliboard at Thanahat union of Chilmari upazila in Kurigram, said their houses went under floodwater and they took shelter on a higherground."		
-31	dev-17	(whole sentence)	AFFECTED_PEOPLE	"However, they are also facing an acute food crisis, the affected dwellers said."		
-32	dev-18	eight	DISPLACED	"Malika Begum of Forfora village in Jaintiapur upazila said her family along with eight other families took refuge at a shelter early Thursday. """		
-33	dev-18	15	DISPLACED	There were 15 families last night.		
-34	dev-18	Seven	DISPLACED	Seven of them left as the floodwater in their localities receded.		
-35	dev-18	547	RELIEF_INFO	The district administration has prepared 547 centres to provide shelter to those affected.		
-36	dev-18	(whole sentence)	RELIEF_INFO	We have allocated sufficient relief goods for the affected people.		
-37	dev-18	(whole sentence)	RELIEF_INFO	We have allocated sufficient relief goods for the affected people.		
-38	dev-20	(whole sentence)	RELIEF_INFO	Medical treatment and essential medicines will be provided to affected communities to prevent disease outbreaks.		
-39	dev-20	(whole sentence)	DISPLACED	"However, 2,85,996 people and 31,203 livestock remain in 3,612 shelters."		
-40	dev-20	"2,85,996"	DISPLACED	"However, 2,85,996 people and 31,203 livestock remain in 3,612 shelters."		
-41	dev-23	(whole sentence)	FATALITIES	The two missing are from Moulvibazar.		
-42	dev-23	two	MISSING	The two missing are from Moulvibazar.		
-43	dev-23	over 0.415 million	DISPLACED	"A total of 3,654 shelters have been opened in the flood-affected districts, providing refuge to over 0.415 million people."		
-44	dev-23	(whole sentence)	RELIEF_INFO	"Along with rescue operations, governmental and non-governmental organisations are distributing relief supplies."		
-45	dev-23	(whole sentence)	RELIEF_INFO	Field hospital has also been set up in Feni.		
-46	dev-24	no new deaths	FATALITIES	"However, no new deaths were reported till 3pm on Sunday."		
-47	dev-24	"3,654"	RELIEF_INFO	"Meanwhile, at least 4,15,273 people have taken shelter in 3,654 shelter centres while 22,298 domestic animals were kept there."		
-48	dev-26	(whole sentence)	DISPLACED	"Hundreds of thousands of people have been displaced across Bangladesh, particularly in the northern, northeastern, and coastal districts in the last few days."		
-49	dev-26	(whole sentence)	DISPLACED	"Hundreds of thousands of people have been displaced across Bangladesh, particularly in the northern, northeastern, and coastal districts in the last few days."		
-50	dev-26	(whole sentence)	AFFECTED_PEOPLE	"Also Read- Chittagong hit hard by flood Thousands of people have been affected in the districts while rising water levels of the major rivers left people stranded in water-logged areas, putting them at risk of water-borne diseases."		
-51	dev-26	200	DISPLACED	Thousands of families were marooned when a 200 meter length of the Kutirpar flood control embankment was breached in Aditmari upazila.		
-52	dev-26	three	RELIEF_INFO	Additional Deputy Commissioner Md Hafizur Rahman said they gave 15 kg of rice to 2000 families in three flood-hit areas of the district.		
-53	dev-26	nearly one lakh	DISPLACED	"Flash floods have already waterlogged nearly one lakh people in Sonatola, Sariakandi, and Dhunat upazilas."		
-54	dev-26	(whole sentence)	DISPLACED	People have taken shelter on flood control embankments and shelter enters.		
-55	dev-26	3.5 lakh	AFFECTED_PEOPLE	The flooding has affected 763 families (a total of 3.5 lakh people).		
-56	dev-26	51	DISPLACED	"Sylhet's acting deputy commissioner Mir Mohammad Mahbubur Rahman said a total of 51 families took shelter in centres, while 79 schools are closed for the floods and 3866 hectares of land are under water."		
-57	dev-27	"Around 100,000"	DISPLACED	"Around 100,000 people across north and north eastern districts have become victims of the recurring landslides and rising water levels of major rivers, making them stranded, water-logged, as well as risking them of water-borne diseases."		
-58	dev-27	(whole sentence)	RELIEF_INFO	They are in need of immediate rehabilitation and relief as well.		
-59	dev-27	(whole sentence)	RELIEF_INFO	The district administration distributed dry foods and clean drinking water to the affected areas.		
-60	dev-27	24	RELIEF_INFO	The upazila administration has set up 24 shelters where 250 families have already been shifted.		
-61	dev-27	(whole sentence)	DISPLACED	The upazila administration has set up 24 shelters where 250 families have already been shifted.		
-62	dev-27	250	DISPLACED	The upazila administration has set up 24 shelters where 250 families have already been shifted.		
-63	dev-27	(whole sentence)	AFFECTED_PEOPLE	The disaster has severely affected the Sunamganj district in Sylhet.		
-64	dev-27	"1,200 homes flooded"	DISPLACED	"In the Fatehpur union of the Bishambharpur upazila, at least 50,000 people in 48 villages are marooned with around 1,200 homes flooded, said Union Council Chairman Ranajit Chandra Rajon."		
-65	dev-27	(whole sentence)	RELIEF_INFO	"Md Fazlur Rahman said a total of 300 metric tons of rice and 1,265 packets of dry food have been supplied to the flood affected people of the 11 upazilas. """		
-66	dev-27	300	RELIEF_INFO	"Md Fazlur Rahman said a total of 300 metric tons of rice and 1,265 packets of dry food have been supplied to the flood affected people of the 11 upazilas. """		
-67	dev-27	"1,265"	RELIEF_INFO	"Md Fazlur Rahman said a total of 300 metric tons of rice and 1,265 packets of dry food have been supplied to the flood affected people of the 11 upazilas. """		
-68	dev-27	(whole sentence)	RELIEF_INFO	"An additional 200 tons of rice and Tk3 lakh have been kept in stock."""		
-69	dev-27	200	RELIEF_INFO	"An additional 200 tons of rice and Tk3 lakh have been kept in stock."""		
-70	dev-27	3 lakh	RELIEF_INFO	"An additional 200 tons of rice and Tk3 lakh have been kept in stock."""		
-71	dev-28	(whole sentence)	AFFECTED_PEOPLE	"These August floods spelled doom for Abdur Rashed, a fish farmer from Lebubunia village in Gabura union of Satkhira. """		
-72	dev-28	(whole sentence)	FATALITIES	"ACUTE WATERLOGGING The floods struck when the pandemic was at its most intense, and as rising death tolls dominated the headlines, the farmers of the country waited for sunnier skies."		
-73	dev-28	000 crore	RELIEF_INFO	"While the government announced a Tk 5,000 crore stimulus package for farmers last April, as of the end of the year, only around half of that was disbursed."		
-74	dev-29	131	RELIEF_INFO	"Meanwhile, the district authorities have opened 131 shelters and formed special teams to provide health services to the people."		
-75	dev-29	"3,000"	RELIEF_INFO	"Bandarban municipality Mayor, Islam Baby, said they are providing meals to 3,000 people twice a day."		
-76	dev-31	50 people have been trapped	DISPLACED	"Sunil Singha, a resident of Sylhet city s Masimpur area, said over 50 people have been trapped inside their houses due to floodwaters."		
-77	dev-31	Around 40	DISPLACED	Around 40 families from Matin Mia Colony have taken shelter in an empty building and at Kishori Mohon Government Primary School.		
-78	dev-32	(whole sentence)	DISPLACED	"Tahmilur Rahman, upazila nirbahi officer of Gowainghat, said: ""Many people have become marooned due to the second phase flood."		
-79	dev-32	Hundreds of people of Zakiganj	AFFECTED_PEOPLE	Hundreds of people of Zakiganj upazila were affected.		
-80	dev-32	(whole sentence)	AFFECTED_PEOPLE	Hundreds of people of Zakiganj upazila were affected.		
-81	dev-33	(whole sentence)	RELIEF_INFO	"With deadlines missed and procedures stalled, a staggering Tk12.67 crore has been returned to the national coffer, leaving the authorities of 284 schools in disrepair and thousands of students in limbo."		
-82	dev-33	(whole sentence)	RELIEF_INFO	"In Chhagalnaiya upazila, out of 78 schools, 65 schools have received Tk3,51,66,987 for repairs, while, in Parshuram upazila, a total of Tk29, 58, 875 has been allocated for 7 schools and in Fulgazi upazila, Tk55, 76, 546 was allocated for nine schools that have gone unutilised."		
-83	dev-34	up to 21	DISPLACED	"After the flash flood hit on Friday, Torofdar raised alarm about not having enough boats to rescue thousands of people stuck in their homes amidst dangerously swelling rivers up to 21 feet in 24 hours."		
-84	dev-35	152	AFFECTED_PEOPLE	"Debajit Singha, the additional divisional commissioner of Sylhet, told New Age that until Wednesday nearly 140 unions out of 152 were flooded by rainwater and onrush of water from upstream India in the Sylhet district, affecting around 7.5 lakh people."		
-85	dev-35	over one lakh	DISPLACED	"The low-lying areas in Sunamganj already were inundated on Wednesday in the flash flood caused by heavy rain and onrush of hilly water from the upstream region, marooning over one lakh people of the affected areas."		
-86	dev-35	(whole sentence)	DISPLACED	"Jagannathpur upazila nirbahi officer Al Bashirul Islam told New Age in the afternoon that 143 flood shelter centres were opened in the upazila and several hundred flood-hit people, whose homes already were inundated by the floodwater, took shelter in different centres by the afternoon."		
-87	dev-35	28	AFFECTED_PEOPLE	"Earlier on May 28, a flash flood had also affected more than one million people in the district, including 30 wards out of 42 in the city, adding immense sufferings to the flood-stricken people, who have suffered from another devastating flood in less than 3 weeks."		
-88	dev-35	(whole sentence)	AFFECTED_PEOPLE	"The bulletin mentioned that 6,75,937 people of 21 wards in the city and 1323 villages at 116 unions under 13 upazilas in the district were affected so far."		
-89	dev-35	"6,75,937"	AFFECTED_PEOPLE	"The bulletin mentioned that 6,75,937 people of 21 wards in the city and 1323 villages at 116 unions under 13 upazilas in the district were affected so far."		
-90	dev-35	21	AFFECTED_PEOPLE	"The bulletin mentioned that 6,75,937 people of 21 wards in the city and 1323 villages at 116 unions under 13 upazilas in the district were affected so far."		
-91	dev-35	627	RELIEF_INFO	" A total of 17,285 flood-stricken people so far had taken shelters in 627 flood shelter centres, including 80 centres in the city,  the deputy commissioner said in the statement."		
-92	dev-35	55	FATALITIES	"Mahram Ali, a Zakiganj police station sub-inspector, told New Age on Wednesday noon that the body of Abdul Halim, 55, a pickup van driver, was recovered in the afternoon from a place near Muhidpur village under the police station."		
-93	dev-36	"20,728"	AFFECTED_PEOPLE	"The Directorate General of Health Services (DGHS) said yesterday in the capital that a total of 20,728 people in the 28 flood-hit districts have been infected by various waterborne diseases, including diarrhoea, and skin disorders."		
-94	dev-36	(whole sentence)	FATALITIES	"Also Read- Floods hit over a million people in Bangladesh DGHS Health Emergency Operations Center and control room reported that around 8,201 people have been affected with diarrhoea, while 2,309 have been suffering from respiratory tract infections, with one death."		
-95	dev-36	"2,309"	AFFECTED_PEOPLE	"Also Read- Floods hit over a million people in Bangladesh DGHS Health Emergency Operations Center and control room reported that around 8,201 people have been affected with diarrhoea, while 2,309 have been suffering from respiratory tract infections, with one death."		
-96	dev-36	10	FATALITIES	"Also Read- Gaibandha flood victims sell off livestock out of desperation According to the DGHS, at least 119 people died in Bangladesh in the monsoon floods between July 10 to August 3."		
-97	dev-37	(whole sentence)	FATALITIES	"The flooding has claimed the life of a young man in Fulgazi upazila, who was swept away by the strong currents, while another person remains missing."		
-98	dev-37	another person remains missing	MISSING	"The flooding has claimed the life of a young man in Fulgazi upazila, who was swept away by the strong currents, while another person remains missing."		
-99	dev-37	Over 400	RELIEF_INFO	Over 400 people have been rescued from flood-stricken areas.		
-100	dev-37	(whole sentence)	FATALITIES	"Although locals managed to rescue him, he was declared dead upon arrival at Fulgazi Upazila Health Complex."		
-101	dev-37	(whole sentence)	DISPLACED	Displaced residents are now seeking shelter as local authorities and volunteer organizations distribute relief supplies.		
-102	dev-37	two	RELIEF_INFO	"With the help of fire service members and student volunteers, two boats have been used to evacuate around 100 people to safety."		
-103	dev-37	around 100	DISPLACED	"With the help of fire service members and student volunteers, two boats have been used to evacuate around 100 people to safety."		
-104	dev-37	two	RELIEF_INFO	"Since Tuesday night, two boats have been deployed, evacuating around 300 people."		
-105	dev-37	evacuating around 300 people	DISPLACED	"Since Tuesday night, two boats have been deployed, evacuating around 300 people."		
-106	dev-37	around 300	DISPLACED	"Since Tuesday night, two boats have been deployed, evacuating around 300 people."		
-107	dev-40	(whole sentence)	DISPLACED	Flood-affected people stranded in remote localities desperately wait for relief amid a situation of complete breakdown of communications system.		
-108	dev-40	over 3.93 lakh	DISPLACED	"The floods have displaced around five lakh people over 3.93 lakh of whom are still living in 3,928 flood shelters across the affected districts of eastern, south-eastern and north-eastern Bangladesh."		
-109	dev-40	(whole sentence)	FATALITIES	"The disaster management and relief ministry daily flood situation report showed that among the dead people 41 were men, 12 were children and six were women."		
-110	dev-40	41	FATALITIES	"The disaster management and relief ministry daily flood situation report showed that among the dead people 41 were men, 12 were children and six were women."		
-111	dev-40	12	FATALITIES	"The disaster management and relief ministry daily flood situation report showed that among the dead people 41 were men, 12 were children and six were women."		
-112	dev-40	six	FATALITIES	"The disaster management and relief ministry daily flood situation report showed that among the dead people 41 were men, 12 were children and six were women."		
-113	dev-40	23	FATALITIES	"Feni recorded the highest 23 deaths, Cumilla recorded 14 deaths, Noakhali nine deaths, Chattogram six deaths, Cox s Bazar three deaths, and Khagrachhari, Brahmanbaria, Lakshmipur and Moulvibazar one death each."		
-114	dev-40	Noakhali nine deaths	FATALITIES	"Feni recorded the highest 23 deaths, Cumilla recorded 14 deaths, Noakhali nine deaths, Chattogram six deaths, Cox s Bazar three deaths, and Khagrachhari, Brahmanbaria, Lakshmipur and Moulvibazar one death each."		
-115	dev-40	nine	FATALITIES	"Feni recorded the highest 23 deaths, Cumilla recorded 14 deaths, Noakhali nine deaths, Chattogram six deaths, Cox s Bazar three deaths, and Khagrachhari, Brahmanbaria, Lakshmipur and Moulvibazar one death each."		
-116	dev-40	six	FATALITIES	"Feni recorded the highest 23 deaths, Cumilla recorded 14 deaths, Noakhali nine deaths, Chattogram six deaths, Cox s Bazar three deaths, and Khagrachhari, Brahmanbaria, Lakshmipur and Moulvibazar one death each."		
-117	dev-40	14	FATALITIES	"Flood affected 14 among 17 upazilas of Cumilla, except Chandina, Meghna and Homna upazilas."		
-118	dev-40	468	AFFECTED_PEOPLE	"According to the Feni 250-bed general hospital authorities, on Friday it received 468 diarrhoea patients with 90 per cent of them children."		
-119	dev-40	90	AFFECTED_PEOPLE	"According to the Feni 250-bed general hospital authorities, on Friday it received 468 diarrhoea patients with 90 per cent of them children."		
-120	dev-41	(whole sentence)	DISPLACED	Some flood affected people started to go back to the flood shelter centres due to the rising of the Dharla river water today.		
+"row	article	found_text	label_given	sentence	answer	note",,,,,,,,,,,,,
+"1	dev-01	(whole sentence)	AFFECTED_PEOPLE	""Rafiqul Islam of the Porakandulia area of Dhobaura said"," """"There is an extreme shortage of dry food and clean water among the Dhobaura flood victims.""		",,,,,,,,,,,,
+"2	dev-02	""approximately 12","000""	DISPLACED	""The Brahmaputra", Dharla, Teesta, and Dudhkumar rivers in Kurigram are witnessing a steady rise in water levels, leading to the trapping of approximately 12,"000 families residing in low-lying areas across nine upazilas of the district.""		",,,,,,,
+"3	dev-02	(whole sentence)	AFFECTED_PEOPLE	""As a result", the plight of the flood-affected people has intensified," with the families in the Char areas suffering the most.""		",,,,,,,,,,,
+"4	dev-02	(whole sentence)	DISPLACED	Many have been forced to abandon their houses and seek refuge on boats and elevated surfaces and face a scarcity of dry food and clean water.		",,,,,,,,,,,,,
+"5	dev-02	More than two hundred	DISPLACED	""More than two hundred families", residing in ten chars including Purba Baladoba, Kalir Alga, Musarchar, and Sadar Char in the Brahmaputra river basin of Ulipur Upazila," have evacuated their homes and are currently living in inhospitable conditions aboard boats and elevated areas.""		",,,,,,,,
+"6	dev-02	(whole sentence)	AFFECTED_PEOPLE	""I have been severely affected by this flood.""""""		",,,,,,,,,,,,,
+"7	dev-02	(whole sentence)	RELIEF_INFO	""We have sufficient cash and dry food stockpiled"," and the UNO and UP chairmen have been instructed to take immediate action when required.""		",,,,,,,,,,,,
+"8	dev-02	(whole sentence)	RELIEF_INFO	""Relief distribution has already commenced"," he said.""		",,,,,,,,,,,,
+"9	dev-04	(whole sentence)	AFFECTED_PEOPLE	""Jurain", Shyampur," and Rayerbagh are affected by the encroached Kadamtali and Manda canals.""		",,,,,,,,,,,
+"10	dev-04	(whole sentence)	AFFECTED_PEOPLE	""Mirpur is affected by the clogged Paris Khal", which the city is currently cleaning," Azaz said.""		",,,,,,,,,,,
+"11	dev-07	(whole sentence)	RELIEF_INFO	""The disaster management and relief ministry came up with this information on Saturday"," adding that they have already sent the necessary amount of reliefs and cash assistance to the people of flood-affected areas.""		",,,,,,,,,,,,
+"12	dev-07	(whole sentence)	RELIEF_INFO	Directives have been given to turn local government and private buildings into shelter centres for the flood-affected people.		",,,,,,,,,,,,,
+"13	dev-08	""3","834""	RELIEF_INFO	""A total of 12",38,048 families have been stranded in the flood while 4,69,523 people took refuge at 3,"834 shelter centers.""		",,,,,,,
+"14	dev-09	""around 20","000""	DISPLACED	""Rangamati district authorities said around 20",000 people from 5,000 families are currently living in landslide-prone areas," with 31 spots marked as high-risk zones in the district town.""		",,,,,,,,,
+"15	dev-09	""5","000""	DISPLACED	""Rangamati district authorities said around 20",000 people from 5,000 families are currently living in landslide-prone areas," with 31 spots marked as high-risk zones in the district town.""		",,,,,,,,,
+"16	dev-10	(whole sentence)	AFFECTED_PEOPLE	""Thousands of people have been affected in the districts", as rising water levels of the major rivers left people stranded in waterlogged areas," putting them at risk of contracting water-borne diseases.""		",,,,,,,,,,,
+"17	dev-10	(whole sentence)	DISPLACED	""Despite the improvement", a huge number of people continue to remain marooned, and cultivable lands," and roads are still flooded.""		",,,,,,,,,,
+"18	dev-10	(whole sentence)	RELIEF_INFO	"" Faridpur Deputy Commissioner Atul Sarkar said:  The flood affected families are being closely monitored"," and are being provided with the necessary relief items.""		",,,,,,,,,,,,
+"19	dev-10	""80","000""	DISPLACED	""The 200kg cow is worth Tk1 lakh", but the highest offer I got was Tk 80,000  According to the district Department Of Livestock Services, there are over 400,000 cows, close to 300,"000 goats and sheep in the district.""		",,,,,,
+"20	dev-13	over 100	DISPLACED	""Fulgazi UNO Fahria Islam informed that collapses occurred at four spots and over 100 people had taken shelter"," with food support provided.""		",,,,,,,,,,,,
+"21	dev-13	100 people had taken shelter	DISPLACED	""Fulgazi UNO Fahria Islam informed that collapses occurred at four spots and over 100 people had taken shelter"," with food support provided.""		",,,,,,,,,,,,
+"22	dev-13	131	DISPLACED	""District commissioner Saiful Islam said 131 schools have been prepared as shelters"," with 150 people already relocated.""		",,,,,,,,,,,,
+"23	dev-13	150	DISPLACED	""District commissioner Saiful Islam said 131 schools have been prepared as shelters"," with 150 people already relocated.""		",,,,,,,,,,,,
+"24	dev-13	A control room has been opened	RELIEF_INFO	A control room has been opened and all public and private institutions have been instructed to safeguard vital documents and equipment.		",,,,,,,,,,,,,
+"25	dev-14	(whole sentence)	DISPLACED	""The office of the deputy commissioners of Feni informed on Friday that 8",966 people from 2,625 families were still awaiting the flash flood to return home from flood shelters," reported New Age correspondent in Feni.""		",,,,,,,,,,
+"26	dev-14	""8","966""	DISPLACED	""The office of the deputy commissioners of Feni informed on Friday that 8",966 people from 2,625 families were still awaiting the flash flood to return home from flood shelters," reported New Age correspondent in Feni.""		",,,,,,,,,
+"27	dev-14	""2","625""	DISPLACED	""The office of the deputy commissioners of Feni informed on Friday that 8",966 people from 2,625 families were still awaiting the flash flood to return home from flood shelters," reported New Age correspondent in Feni.""		",,,,,,,,,
+"28	dev-15	11	DISPLACED	""As Halda was flowing 68 cm above its danger level at Narayanhat point as of 11:00am today", most of the low-lying areas of Fatikchhari, including Narayanhat, Bhujpur, Paindong, Lelang, Samitirhat, Harualchari," Suabil were submerged by floodwater. """"""		",,,,,
+"29	dev-15	(whole sentence)	DISPLACED	""Apart from Fatikchhari", many people in Raozan, Lohagara, Satkania, Chandanaish," Mirsarai and Sitakunda remain stranded at home due to the flash floods.""		",,,,,,,,
+"30	dev-17	65	DISPLACED	""Flood victim Ahela Bewa",65, of Heliboard at Thanahat union of Chilmari upazila in Kurigram," said their houses went under floodwater and they took shelter on a higherground.""		",,,,,,,,,,
+"31	dev-17	(whole sentence)	AFFECTED_PEOPLE	""However", they are also facing an acute food crisis," the affected dwellers said.""		",,,,,,,,,,,
+"32	dev-18	eight	DISPLACED	""Malika Begum of Forfora village in Jaintiapur upazila said her family along with eight other families took refuge at a shelter early Thursday. """"""		",,,,,,,,,,,,,
+"33	dev-18	15	DISPLACED	There were 15 families last night.		",,,,,,,,,,,,,
+"34	dev-18	Seven	DISPLACED	Seven of them left as the floodwater in their localities receded.		",,,,,,,,,,,,,
+"35	dev-18	547	RELIEF_INFO	The district administration has prepared 547 centres to provide shelter to those affected.		",,,,,,,,,,,,,
+"36	dev-18	(whole sentence)	RELIEF_INFO	We have allocated sufficient relief goods for the affected people.		",,,,,,,,,,,,,
+"37	dev-18	(whole sentence)	RELIEF_INFO	We have allocated sufficient relief goods for the affected people.		",,,,,,,,,,,,,
+"38	dev-20	(whole sentence)	RELIEF_INFO	Medical treatment and essential medicines will be provided to affected communities to prevent disease outbreaks.		",,,,,,,,,,,,,
+"39	dev-20	(whole sentence)	DISPLACED	""However",2,85,996 people and 31,203 livestock remain in 3,"612 shelters.""		",,,,,,,,
+"40	dev-20	""2",85,"996""	DISPLACED	""However",2,85,996 people and 31,203 livestock remain in 3,"612 shelters.""		",,,,,,
+"41	dev-23	(whole sentence)	FATALITIES	The two missing are from Moulvibazar.		",,,,,,,,,,,,,
+"42	dev-23	two	MISSING	The two missing are from Moulvibazar.		",,,,,,,,,,,,,
+"43	dev-23	over 0.415 million	DISPLACED	""A total of 3",654 shelters have been opened in the flood-affected districts," providing refuge to over 0.415 million people.""		",,,,,,,,,,,
+"44	dev-23	(whole sentence)	RELIEF_INFO	""Along with rescue operations"," governmental and non-governmental organisations are distributing relief supplies.""		",,,,,,,,,,,,
+"45	dev-23	(whole sentence)	RELIEF_INFO	Field hospital has also been set up in Feni.		",,,,,,,,,,,,,
+"46	dev-24	no new deaths	FATALITIES	""However"," no new deaths were reported till 3pm on Sunday.""		",,,,,,,,,,,,
+"47	dev-24	""3","654""	RELIEF_INFO	""Meanwhile", at least 4,15,273 people have taken shelter in 3,654 shelter centres while 22,"298 domestic animals were kept there.""		",,,,,,,
+"48	dev-26	(whole sentence)	DISPLACED	""Hundreds of thousands of people have been displaced across Bangladesh", particularly in the northern, northeastern," and coastal districts in the last few days.""		",,,,,,,,,,
+"49	dev-26	(whole sentence)	DISPLACED	""Hundreds of thousands of people have been displaced across Bangladesh", particularly in the northern, northeastern," and coastal districts in the last few days.""		",,,,,,,,,,
+"50	dev-26	(whole sentence)	AFFECTED_PEOPLE	""Also Read- Chittagong hit hard by flood Thousands of people have been affected in the districts while rising water levels of the major rivers left people stranded in water-logged areas"," putting them at risk of water-borne diseases.""		",,,,,,,,,,,,
+"51	dev-26	200	DISPLACED	Thousands of families were marooned when a 200 meter length of the Kutirpar flood control embankment was breached in Aditmari upazila.		",,,,,,,,,,,,,
+"52	dev-26	three	RELIEF_INFO	Additional Deputy Commissioner Md Hafizur Rahman said they gave 15 kg of rice to 2000 families in three flood-hit areas of the district.		",,,,,,,,,,,,,
+"53	dev-26	nearly one lakh	DISPLACED	""Flash floods have already waterlogged nearly one lakh people in Sonatola", Sariakandi," and Dhunat upazilas.""		",,,,,,,,,,,
+"54	dev-26	(whole sentence)	DISPLACED	People have taken shelter on flood control embankments and shelter enters.		",,,,,,,,,,,,,
+"55	dev-26	3.5 lakh	AFFECTED_PEOPLE	The flooding has affected 763 families (a total of 3.5 lakh people).		",,,,,,,,,,,,,
+"56	dev-26	51	DISPLACED	""Sylhet's acting deputy commissioner Mir Mohammad Mahbubur Rahman said a total of 51 families took shelter in centres"," while 79 schools are closed for the floods and 3866 hectares of land are under water.""		",,,,,,,,,,,,
+"57	dev-27	""Around 100","000""	DISPLACED	""Around 100",000 people across north and north eastern districts have become victims of the recurring landslides and rising water levels of major rivers, making them stranded, water-logged," as well as risking them of water-borne diseases.""		",,,,,,,,
+"58	dev-27	(whole sentence)	RELIEF_INFO	They are in need of immediate rehabilitation and relief as well.		",,,,,,,,,,,,,
+"59	dev-27	(whole sentence)	RELIEF_INFO	The district administration distributed dry foods and clean drinking water to the affected areas.		",,,,,,,,,,,,,
+"60	dev-27	24	RELIEF_INFO	The upazila administration has set up 24 shelters where 250 families have already been shifted.		",,,,,,,,,,,,,
+"61	dev-27	(whole sentence)	DISPLACED	The upazila administration has set up 24 shelters where 250 families have already been shifted.		",,,,,,,,,,,,,
+"62	dev-27	250	DISPLACED	The upazila administration has set up 24 shelters where 250 families have already been shifted.		",,,,,,,,,,,,,
+"63	dev-27	(whole sentence)	AFFECTED_PEOPLE	The disaster has severely affected the Sunamganj district in Sylhet.		",,,,,,,,,,,,,
+"64	dev-27	""1","200 homes flooded""	DISPLACED	""In the Fatehpur union of the Bishambharpur upazila", at least 50,000 people in 48 villages are marooned with around 1,200 homes flooded," said Union Council Chairman Ranajit Chandra Rajon.""		",,,,,,,,
+"65	dev-27	(whole sentence)	RELIEF_INFO	""Md Fazlur Rahman said a total of 300 metric tons of rice and 1","265 packets of dry food have been supplied to the flood affected people of the 11 upazilas. """"""		",,,,,,,,,,,,
+"66	dev-27	300	RELIEF_INFO	""Md Fazlur Rahman said a total of 300 metric tons of rice and 1","265 packets of dry food have been supplied to the flood affected people of the 11 upazilas. """"""		",,,,,,,,,,,,
+"67	dev-27	""1","265""	RELIEF_INFO	""Md Fazlur Rahman said a total of 300 metric tons of rice and 1","265 packets of dry food have been supplied to the flood affected people of the 11 upazilas. """"""		",,,,,,,,,,,
+"68	dev-27	(whole sentence)	RELIEF_INFO	""An additional 200 tons of rice and Tk3 lakh have been kept in stock.""""""		",,,,,,,,,,,,,
+"69	dev-27	200	RELIEF_INFO	""An additional 200 tons of rice and Tk3 lakh have been kept in stock.""""""		",,,,,,,,,,,,,
+"70	dev-27	3 lakh	RELIEF_INFO	""An additional 200 tons of rice and Tk3 lakh have been kept in stock.""""""		",,,,,,,,,,,,,
+"71	dev-28	(whole sentence)	AFFECTED_PEOPLE	""These August floods spelled doom for Abdur Rashed"," a fish farmer from Lebubunia village in Gabura union of Satkhira. """"""		",,,,,,,,,,,,
+"72	dev-28	(whole sentence)	FATALITIES	""ACUTE WATERLOGGING The floods struck when the pandemic was at its most intense", and as rising death tolls dominated the headlines," the farmers of the country waited for sunnier skies.""		",,,,,,,,,,,
+"73	dev-28	000 crore	RELIEF_INFO	""While the government announced a Tk 5",000 crore stimulus package for farmers last April, as of the end of the year," only around half of that was disbursed.""		",,,,,,,,,,
+"74	dev-29	131	RELIEF_INFO	""Meanwhile"," the district authorities have opened 131 shelters and formed special teams to provide health services to the people.""		",,,,,,,,,,,,
+"75	dev-29	""3","000""	RELIEF_INFO	""Bandarban municipality Mayor", Islam Baby, said they are providing meals to 3,"000 people twice a day.""		",,,,,,,,,
+"76	dev-31	50 people have been trapped	DISPLACED	""Sunil Singha", a resident of Sylhet city s Masimpur area," said over 50 people have been trapped inside their houses due to floodwaters.""		",,,,,,,,,,,
+"77	dev-31	Around 40	DISPLACED	Around 40 families from Matin Mia Colony have taken shelter in an empty building and at Kishori Mohon Government Primary School.		",,,,,,,,,,,,,
+"78	dev-32	(whole sentence)	DISPLACED	""Tahmilur Rahman", upazila nirbahi officer of Gowainghat," said: """"Many people have become marooned due to the second phase flood.""		",,,,,,,,,,,
+"79	dev-32	Hundreds of people of Zakiganj	AFFECTED_PEOPLE	Hundreds of people of Zakiganj upazila were affected.		",,,,,,,,,,,,,
+"80	dev-32	(whole sentence)	AFFECTED_PEOPLE	Hundreds of people of Zakiganj upazila were affected.		",,,,,,,,,,,,,
+"81	dev-33	(whole sentence)	RELIEF_INFO	""With deadlines missed and procedures stalled", a staggering Tk12.67 crore has been returned to the national coffer," leaving the authorities of 284 schools in disrepair and thousands of students in limbo.""		",,,,,,,,,,,
+"82	dev-33	(whole sentence)	RELIEF_INFO	""In Chhagalnaiya upazila", out of 78 schools, 65 schools have received Tk3,51,66,987 for repairs, while, in Parshuram upazila, a total of Tk29,58, 875 has been allocated for 7 schools and in Fulgazi upazila, Tk55,76," 546 was allocated for nine schools that have gone unutilised.""		"
+"83	dev-34	up to 21	DISPLACED	""After the flash flood hit on Friday"," Torofdar raised alarm about not having enough boats to rescue thousands of people stuck in their homes amidst dangerously swelling rivers up to 21 feet in 24 hours.""		",,,,,,,,,,,,
+"84	dev-35	152	AFFECTED_PEOPLE	""Debajit Singha", the additional divisional commissioner of Sylhet, told New Age that until Wednesday nearly 140 unions out of 152 were flooded by rainwater and onrush of water from upstream India in the Sylhet district," affecting around 7.5 lakh people.""		",,,,,,,,,,
+"85	dev-35	over one lakh	DISPLACED	""The low-lying areas in Sunamganj already were inundated on Wednesday in the flash flood caused by heavy rain and onrush of hilly water from the upstream region"," marooning over one lakh people of the affected areas.""		",,,,,,,,,,,,
+"86	dev-35	(whole sentence)	DISPLACED	""Jagannathpur upazila nirbahi officer Al Bashirul Islam told New Age in the afternoon that 143 flood shelter centres were opened in the upazila and several hundred flood-hit people", whose homes already were inundated by the floodwater," took shelter in different centres by the afternoon.""		",,,,,,,,,,,
+"87	dev-35	28	AFFECTED_PEOPLE	""Earlier on May 28", a flash flood had also affected more than one million people in the district, including 30 wards out of 42 in the city, adding immense sufferings to the flood-stricken people," who have suffered from another devastating flood in less than 3 weeks.""		",,,,,,,,,
+"88	dev-35	(whole sentence)	AFFECTED_PEOPLE	""The bulletin mentioned that 6",75,"937 people of 21 wards in the city and 1323 villages at 116 unions under 13 upazilas in the district were affected so far.""		",,,,,,,,,,,
+"89	dev-35	""6",75,"937""	AFFECTED_PEOPLE	""The bulletin mentioned that 6",75,"937 people of 21 wards in the city and 1323 villages at 116 unions under 13 upazilas in the district were affected so far.""		",,,,,,,,,
+"90	dev-35	21	AFFECTED_PEOPLE	""The bulletin mentioned that 6",75,"937 people of 21 wards in the city and 1323 villages at 116 unions under 13 upazilas in the district were affected so far.""		",,,,,,,,,,,
+"91	dev-35	627	RELIEF_INFO	"" A total of 17",285 flood-stricken people so far had taken shelters in 627 flood shelter centres, including 80 centres in the city,"  the deputy commissioner said in the statement.""		",,,,,,,,,,
+"92	dev-35	55	FATALITIES	""Mahram Ali", a Zakiganj police station sub-inspector, told New Age on Wednesday noon that the body of Abdul Halim,55, a pickup van driver," was recovered in the afternoon from a place near Muhidpur village under the police station.""		",,,,,,,,
+"93	dev-36	""20","728""	AFFECTED_PEOPLE	""The Directorate General of Health Services (DGHS) said yesterday in the capital that a total of 20",728 people in the 28 flood-hit districts have been infected by various waterborne diseases, including diarrhoea," and skin disorders.""		",,,,,,,,,
+"94	dev-36	(whole sentence)	FATALITIES	""Also Read- Floods hit over a million people in Bangladesh DGHS Health Emergency Operations Center and control room reported that around 8",201 people have been affected with diarrhoea, while 2,309 have been suffering from respiratory tract infections," with one death.""		",,,,,,,,,
+"95	dev-36	""2","309""	AFFECTED_PEOPLE	""Also Read- Floods hit over a million people in Bangladesh DGHS Health Emergency Operations Center and control room reported that around 8",201 people have been affected with diarrhoea, while 2,309 have been suffering from respiratory tract infections," with one death.""		",,,,,,,,
+"96	dev-36	10	FATALITIES	""Also Read- Gaibandha flood victims sell off livestock out of desperation According to the DGHS"," at least 119 people died in Bangladesh in the monsoon floods between July 10 to August 3.""		",,,,,,,,,,,,
+"97	dev-37	(whole sentence)	FATALITIES	""The flooding has claimed the life of a young man in Fulgazi upazila", who was swept away by the strong currents," while another person remains missing.""		",,,,,,,,,,,
+"98	dev-37	another person remains missing	MISSING	""The flooding has claimed the life of a young man in Fulgazi upazila", who was swept away by the strong currents," while another person remains missing.""		",,,,,,,,,,,
+"99	dev-37	Over 400	RELIEF_INFO	Over 400 people have been rescued from flood-stricken areas.		",,,,,,,,,,,,,
+"100	dev-37	(whole sentence)	FATALITIES	""Although locals managed to rescue him"," he was declared dead upon arrival at Fulgazi Upazila Health Complex.""		",,,,,,,,,,,,
+"101	dev-37	(whole sentence)	DISPLACED	Displaced residents are now seeking shelter as local authorities and volunteer organizations distribute relief supplies.		",,,,,,,,,,,,,
+"102	dev-37	two	RELIEF_INFO	""With the help of fire service members and student volunteers"," two boats have been used to evacuate around 100 people to safety.""		",,,,,,,,,,,,
+"103	dev-37	around 100	DISPLACED	""With the help of fire service members and student volunteers"," two boats have been used to evacuate around 100 people to safety.""		",,,,,,,,,,,,
+"104	dev-37	two	RELIEF_INFO	""Since Tuesday night", two boats have been deployed," evacuating around 300 people.""		",,,,,,,,,,,
+"105	dev-37	evacuating around 300 people	DISPLACED	""Since Tuesday night", two boats have been deployed," evacuating around 300 people.""		",,,,,,,,,,,
+"106	dev-37	around 300	DISPLACED	""Since Tuesday night", two boats have been deployed," evacuating around 300 people.""		",,,,,,,,,,,
+"107	dev-40	(whole sentence)	DISPLACED	Flood-affected people stranded in remote localities desperately wait for relief amid a situation of complete breakdown of communications system.		",,,,,,,,,,,,,
+"108	dev-40	over 3.93 lakh	DISPLACED	""The floods have displaced around five lakh people over 3.93 lakh of whom are still living in 3",928 flood shelters across the affected districts of eastern," south-eastern and north-eastern Bangladesh.""		",,,,,,,,,,,
+"109	dev-40	(whole sentence)	FATALITIES	""The disaster management and relief ministry daily flood situation report showed that among the dead people 41 were men"," 12 were children and six were women.""		",,,,,,,,,,,,
+"110	dev-40	41	FATALITIES	""The disaster management and relief ministry daily flood situation report showed that among the dead people 41 were men"," 12 were children and six were women.""		",,,,,,,,,,,,
+"111	dev-40	12	FATALITIES	""The disaster management and relief ministry daily flood situation report showed that among the dead people 41 were men"," 12 were children and six were women.""		",,,,,,,,,,,,
+"112	dev-40	six	FATALITIES	""The disaster management and relief ministry daily flood situation report showed that among the dead people 41 were men"," 12 were children and six were women.""		",,,,,,,,,,,,
+"113	dev-40	23	FATALITIES	""Feni recorded the highest 23 deaths", Cumilla recorded 14 deaths, Noakhali nine deaths, Chattogram six deaths, Cox s Bazar three deaths, and Khagrachhari, Brahmanbaria," Lakshmipur and Moulvibazar one death each.""		",,,,,,
+"114	dev-40	Noakhali nine deaths	FATALITIES	""Feni recorded the highest 23 deaths", Cumilla recorded 14 deaths, Noakhali nine deaths, Chattogram six deaths, Cox s Bazar three deaths, and Khagrachhari, Brahmanbaria," Lakshmipur and Moulvibazar one death each.""		",,,,,,
+"115	dev-40	nine	FATALITIES	""Feni recorded the highest 23 deaths", Cumilla recorded 14 deaths, Noakhali nine deaths, Chattogram six deaths, Cox s Bazar three deaths, and Khagrachhari, Brahmanbaria," Lakshmipur and Moulvibazar one death each.""		",,,,,,
+"116	dev-40	six	FATALITIES	""Feni recorded the highest 23 deaths", Cumilla recorded 14 deaths, Noakhali nine deaths, Chattogram six deaths, Cox s Bazar three deaths, and Khagrachhari, Brahmanbaria," Lakshmipur and Moulvibazar one death each.""		",,,,,,
+"117	dev-40	14	FATALITIES	""Flood affected 14 among 17 upazilas of Cumilla", except Chandina," Meghna and Homna upazilas.""		",,,,,,,,,,,
+"118	dev-40	468	AFFECTED_PEOPLE	""According to the Feni 250-bed general hospital authorities"," on Friday it received 468 diarrhoea patients with 90 per cent of them children.""		",,,,,,,,,,,,
+"119	dev-40	90	AFFECTED_PEOPLE	""According to the Feni 250-bed general hospital authorities"," on Friday it received 468 diarrhoea patients with 90 per cent of them children.""		",,,,,,,,,,,,
+"120	dev-41	(whole sentence)	DISPLACED	Some flood affected people started to go back to the flood shelter centres due to the rising of the Dharla river water today.		",,,,,,,,,,,,,

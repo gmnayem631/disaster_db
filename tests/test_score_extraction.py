@@ -103,6 +103,15 @@ def test_mistake_list_says_what_the_model_said_instead():
     assert result["errors"][0]["error"] == "missed"
 
 
+def test_only_yes_answers_from_the_authors_check_become_annotations():
+    from score_extraction import extra_gold
+    key = [{"row": "1", "article": "dev-01", "start": "10", "text": "150", "label": "DISPLACED"},
+           {"row": "2", "article": "dev-01", "start": "40", "text": "131", "label": "DISPLACED"},
+           {"row": "3", "article": "dev-02", "start": "5", "text": "two", "label": "RELIEF_INFO"}]
+    extra = extra_gold({1: "Yes ", 2: "no", 3: "unsure"}, key)
+    assert extra == {"dev-01": [{"start": 10, "end": 13, "label": "DISPLACED", "text": "150"}]}
+
+
 def test_hybrid_keeps_xlmr_class_and_adds_only_numbers_xlmr_missed():
     from score_extraction import hybrid_spans
     xlmr = [p(0, 9, "DISPLACED")]
