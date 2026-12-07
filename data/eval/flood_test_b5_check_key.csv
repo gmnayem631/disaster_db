@@ -1,0 +1,128 @@
+row,article,start,text,label,models
+1,test-01,493,"In Feni, Parshuram, Fulgazi, and Chhagalnaiya upazilas have been badly affected.",AFFECTED_PEOPLE,qwen
+2,test-01,1722,over one lakh,AFFECTED_PEOPLE,qwen
+3,test-02,2569,four,RELIEF_INFO,qwen
+4,test-02,2589,more than two hundred,RELIEF_INFO,qwen
+5,test-04,1870,one,FATALITIES,qwen
+6,test-05,833,11,RELIEF_INFO,qwen
+7,test-06,0,Students work to arrange relief goods for the flood-affected people of the country at the Teacher-Student Centre of Dhak,RELIEF_INFO,qwen
+8,test-06,736,"the number of overall flood-affected people, however, decreased by 3.42 lakh",DISPLACED,xlmr
+9,test-06,803,3.42 lakh to 54.8 lakh,AFFECTED_PEOPLE,qwen
+10,test-06,1230,12.27 lakh,DISPLACED,qwen
+11,test-06,1466,one,FATALITIES,qwen
+12,test-06,2741,724,RELIEF_INFO,qwen
+13,test-06,3563,Waterborne diseases were seen among the flood-affected people in Lakshmipur.,AFFECTED_PEOPLE,qwen
+14,test-08,1259,"Meanwhile, many have also gone missing amid the flood, Saifullah said. """,MISSING,qwen
+15,test-08,1454,94,RELIEF_INFO,qwen
+16,test-10,994,3,RELIEF_INFO,qwen
+17,test-10,1471,Field hospitals have been prepared to provide treatments,RELIEF_INFO,xlmr
+18,test-11,0,Rescuers and people wade through flood waters to take rescued flood-affected people to a safe place in Feni on Friday.,DISPLACED,qwen
+19,test-11,2862,17,AFFECTED_PEOPLE,qwen
+20,test-11,5098,10.73 lakh customers remained disconnected,DISPLACED,xlmr
+21,test-14,76,134 million,RELIEF_INFO,qwen
+22,test-14,1130,2.5 million,AFFECTED_PEOPLE,qwen
+23,test-14,1207,1.8 million,AFFECTED_PEOPLE,qwen
+24,test-16,97,one new in Khagrachhari,FATALITIES,xlmr
+25,test-16,97,one,FATALITIES,qwen
+26,test-16,1487,Army health camps in district towns along with six health camps in six upazilas and seven private hospitals have been in,RELIEF_INFO,xlmr
+27,test-16,1571,seven,RELIEF_INFO,qwen
+28,test-16,1816,Dedicated health camps are being set up outside the health complex,RELIEF_INFO,xlmr
+29,test-16,2078,30,RELIEF_INFO,qwen
+30,test-17,1209,At least five,MISSING,qwen
+31,test-17,1218,"five people, including two students, remained missing",MISSING,xlmr
+32,test-17,1984,three people went missing,MISSING,xlmr
+33,test-17,1984,three,MISSING,qwen
+34,test-17,2193,30,MISSING,qwen
+35,test-17,2201,one,MISSING,qwen
+36,test-17,2272,70,MISSING,qwen
+37,test-17,3210,197,RELIEF_INFO,qwen
+38,test-17,4801,Seven hundred tourists at Sajek in Rangamati became stranded,DISPLACED,xlmr
+39,test-17,4801,Seven hundred,DISPLACED,qwen
+40,test-21,1400,567 medical teams are on duty,RELIEF_INFO,xlmr
+41,test-21,1400,567,RELIEF_INFO,qwen
+42,test-21,1470,"However, the coordination team of the Anti-Discrimination Student Movement continued to raise funds and relief for flood",RELIEF_INFO,qwen
+43,test-21,1607,Tk 77.8 million has been raised,RELIEF_INFO,xlmr
+44,test-21,1932,Tk 7.12 million has been spent on various relief activities,RELIEF_INFO,xlmr
+45,test-21,2327,Tk 8.3 million was received through mobile banking,RELIEF_INFO,xlmr
+46,test-21,4009,nine people were seriously injured,FATALITIES,xlmr
+47,test-23,821,two,AFFECTED_PEOPLE,qwen
+48,test-24,750,"Apart from these, the army men will take the flood-affected people to a safer place, select temporary shelters for those",RELIEF_INFO,qwen
+49,test-24,1110,"Sylhet district's Gowainghat, Kanaighat, Companiganj, Jaintiapur, and Sylhet Sadar upazilas are the most affected along ",AFFECTED_PEOPLE,qwen
+50,test-25,853,As DC Muhammad Azizur Rahman put it:  We have started distributing dry food and food items among the waterlogged familie,RELIEF_INFO,qwen
+51,test-25,1084,Also Read- Cox's Bazar flood situation unchanged Upazila Nirbahi Officer (UNO) of Sarankhola Khatune Jannat distributed ,RELIEF_INFO,qwen
+52,test-26,189,"12, 864 people have fallen ill",AFFECTED_PEOPLE,xlmr
+53,test-26,189,12,AFFECTED_PEOPLE,qwen
+54,test-26,193,864,AFFECTED_PEOPLE,qwen
+55,test-27,264,around 3,FATALITIES,qwen
+56,test-28,331,28,DISPLACED,qwen
+57,test-28,2022,37,DISPLACED,qwen
+58,test-29,1861,"MAROONED IN KURIGRAM Upon reaching Kurigram, I requested my colleague to take me to the most remote areas affected by th",DISPLACED,qwen
+59,test-29,5999,hundreds took shelter with their livestock,DISPLACED,xlmr
+60,test-29,6054,seven,DISPLACED,qwen
+61,test-29,6370,at least 12,DISPLACED,qwen
+62,test-29,6379,12 families sheltering,DISPLACED,xlmr
+63,test-29,6546,60,DISPLACED,qwen
+64,test-29,7455,500 flood-affected families have received government aid,AFFECTED_PEOPLE,xlmr
+65,test-29,7455,500,RELIEF_INFO,qwen
+66,test-29,7925,"37,000 families in 55 of 73 unions in Kurigram's nine upazilas have been affected",AFFECTED_PEOPLE,xlmr
+67,test-29,7925,"37,000",AFFECTED_PEOPLE,qwen
+68,test-30,1659,Cox's Bazar,FATALITIES,xlmr
+69,test-30,1976,10 people went missing,MISSING,xlmr
+70,test-30,1976,10,MISSING,qwen
+71,test-30,2409,"184,900 people in eight upazilas of",DISPLACED,xlmr
+72,test-30,2409,"184,900",DISPLACED,qwen
+73,test-30,3977,More than 160,RELIEF_INFO,qwen
+74,test-30,3987,"160 army personnel in 40 rescue vehicles, 71 navy personnel in eight rescue vehicles, and boats of border guards were se",RELIEF_INFO,xlmr
+75,test-30,4029,71,RELIEF_INFO,qwen
+76,test-30,4119,A water treatment plant has been set up there,RELIEF_INFO,xlmr
+77,test-31,616,"Of them, 39 were men, six were women and seven were children",FATALITIES,xlmr
+78,test-31,1103,"502,501",DISPLACED,qwen
+79,test-33,110,12,FATALITIES,qwen
+80,test-34,209,at least 300,DISPLACED,qwen
+81,test-34,538,"impacted at least 4,000 families",AFFECTED_PEOPLE,xlmr
+82,test-34,547,"at least 4,000",DISPLACED,qwen
+83,test-34,627,25,DISPLACED,qwen
+84,test-34,631,more than 300,DISPLACED,qwen
+85,test-34,1710,"2,500",AFFECTED_PEOPLE,qwen
+86,test-35,1024,545 crore,RELIEF_INFO,qwen
+87,test-35,2605,the deaths of so many,FATALITIES,xlmr
+88,test-36,577,"3,403",RELIEF_INFO,qwen
+89,test-36,1000,"1,750,000",AFFECTED_PEOPLE,qwen
+90,test-36,2079,"428,755",RELIEF_INFO,qwen
+91,test-36,2290,14,FATALITIES,qwen
+92,test-36,2438,targeting 1.2 million people,AFFECTED_PEOPLE,xlmr
+93,test-36,2448,1.2 million,AFFECTED_PEOPLE,qwen
+94,test-36,2483,79.8 million,RELIEF_INFO,qwen
+95,test-36,2550,"around 700,000",RELIEF_INFO,qwen
+96,test-36,2616,15.6 million,RELIEF_INFO,qwen
+97,test-38,1912,32,DISPLACED,qwen
+98,test-39,0,A total of 800 people in the flood affected areas of Mymensingh have received free healthcare and medicine,RELIEF_INFO,xlmr
+99,test-39,11,800,RELIEF_INFO,qwen
+100,test-39,327,3,RELIEF_INFO,qwen
+101,test-39,873,50,RELIEF_INFO,qwen
+102,test-39,928,403,RELIEF_INFO,qwen
+103,test-39,965,369,RELIEF_INFO,qwen
+104,test-40,603,340 crore,RELIEF_INFO,qwen
+105,test-41,544,six,RELIEF_INFO,qwen
+106,test-41,1031,A control room has been set up at the Ministry of Disaster Management and Relief,RELIEF_INFO,xlmr
+107,test-41,1611,160 army personnel have been deployed,RELIEF_INFO,xlmr
+108,test-41,1611,160,RELIEF_INFO,qwen
+109,test-41,1706,a water treatment plant has been set up,RELIEF_INFO,xlmr
+110,test-41,1751,71 navy personnel along with eight rescue vehicles are on the job,RELIEF_INFO,xlmr
+111,test-41,1751,71,RELIEF_INFO,qwen
+112,test-41,2041,"Approximately 300,000",AFFECTED_PEOPLE,qwen
+113,test-41,2085,One,FATALITIES,qwen
+114,test-41,2121,78,RELIEF_INFO,qwen
+115,test-41,2178,76,RELIEF_INFO,qwen
+116,test-41,2618,"1,21,200",DISPLACED,qwen
+117,test-41,2677,345,RELIEF_INFO,qwen
+118,test-41,2751,88,RELIEF_INFO,qwen
+119,test-41,2916,"20,175",DISPLACED,qwen
+120,test-41,2970,232,RELIEF_INFO,qwen
+121,test-41,3036,127,RELIEF_INFO,qwen
+122,test-41,3220,"12,966",DISPLACED,qwen
+123,test-41,3441,"15,422",DISPLACED,qwen
+124,test-41,3495,117,RELIEF_INFO,qwen
+125,test-41,3569,18,RELIEF_INFO,qwen
+126,test-42,337,"4,15,273",DISPLACED,qwen
+127,test-42,1701,field hospitals have been prepared to provide health services,RELIEF_INFO,xlmr

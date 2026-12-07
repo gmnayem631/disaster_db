@@ -112,6 +112,15 @@ def test_only_yes_answers_from_the_authors_check_become_annotations():
     assert extra == {"dev-01": [{"start": 10, "end": 13, "label": "DISPLACED", "text": "150"}]}
 
 
+def test_overlapping_yes_rows_of_one_class_are_one_annotation():
+    from score_extraction import extra_gold
+    key = [{"row": "1", "article": "a", "start": "10", "text": "over 100", "label": "DISPLACED"},
+           {"row": "2", "article": "a", "start": "15", "text": "100 people had taken shelter", "label": "DISPLACED"},
+           {"row": "3", "article": "a", "start": "15", "text": "100", "label": "MISSING"}]
+    spans = extra_gold({1: "yes", 2: "yes", 3: "yes"}, key)["a"]
+    assert [(s["label"], s["start"], s["end"]) for s in spans] == [("DISPLACED", 10, 43), ("MISSING", 15, 18)]
+
+
 def test_hybrid_keeps_xlmr_class_and_adds_only_numbers_xlmr_missed():
     from score_extraction import hybrid_spans
     xlmr = [p(0, 9, "DISPLACED")]

@@ -279,6 +279,20 @@ def extra_gold(answers, key):
         start = int(k["start"])
         extra.setdefault(k["article"], []).append(
             {"start": start, "end": start + len(k["text"]), "label": k["label"], "text": k["text"]})
+    # Both models often mark the same number with a different cut ("over 100" /
+    # "100 people had taken shelter"). Two "yes" rows of one class that overlap are
+    # ONE annotation, otherwise a single correct answer would also count as a miss.
+    for article, spans in extra.items():
+        merged = []
+        for s in sorted(spans, key=lambda s: (s["label"], s["start"])):
+            last = merged[-1] if merged else None
+            if last and last["label"] == s["label"] and s["start"] < last["end"]:
+                if len(s["text"]) > len(last["text"]):
+                    last["text"] = s["text"]
+                last["end"] = max(last["end"], s["end"])
+            else:
+                merged.append(dict(s))
+        extra[article] = merged
     return extra
 
 
